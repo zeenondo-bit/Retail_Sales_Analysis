@@ -36,7 +36,7 @@ _To be added._
 ## Repository Structure
 ```
 Retail_Sales_Analysis/
-├── 1. README.md
+├── README.md
 ├── 2. Project Description & Raw_Data/   # Case study brief and raw dataset
 ├── 3. Project Planning/                 # Miro process plan, Canva Gantt chart
 ├── 4. Data Processing/                  # Databricks SQL cleaning + analysis
