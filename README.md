@@ -37,10 +37,10 @@ _To be added._
 ```
 Retail_Sales_Analysis/
 ├── README.md
-├── 2. Project Description & Raw_Data/   # Case study brief and raw dataset
-├── 3. Project Planning/                 # Miro process plan, Canva Gantt chart
-├── 4. Data Processing/                  # Databricks SQL cleaning + analysis
-└── 5. Project Presentation/             # Final insights presentation
+├── 1. Project Description & Raw Data/   # Case study brief and raw dataset
+├── 2. Project Planning/                 # Miro process plan, Canva Gantt chart
+├── 3. Data Processing/                  # Databricks SQL cleaning + analysis
+└── 4. Project Presentation/             # Final insights presentation
 ```
 
 ## Author
