@@ -18,7 +18,7 @@ Retail store sales case study: cleaning and analysing daily sales of a single pr
 |---|---|
 | Planning | Miro (process plan), Canva (Gantt chart) |
 | Data cleaning & analysis | Databricks SQL |
-| Visualisation & reporting | Power BI, Excel, Looker Studio (Data Studio), PowerPoint |
+| Visualisation & reporting | Power BI, Excel, Looker Studio (Data Studio), Lovable, PowerPoint |
 | Version control | GitHub |
 
 ## Approach
@@ -26,7 +26,7 @@ Retail store sales case study: cleaning and analysing daily sales of a single pr
 2. **Explore:** Profile the data: row counts, date range, blanks, negative values, data types
 3. **Clean:** Fix date formats, add date parts (month, day name, weekday/weekend), keep complete rows only
 4. **Analyse:** Daily price per unit, gross profit and margin, promo vs regular days (promo = price at least 5% below the 8-week high), price elasticity of demand (arc method) for three promotions
-5. **Present:** Dashboards in Power BI, Excel and Looker Studio, plus a final presentation
+5. **Present:** Dashboards in Power BI, Excel, Looker Studio and Lovable, plus a final presentation
 
 ## Key Insights
 - **Sales of R186.9m but a gross loss of R7.1m** (-3.8% margin). Cost of sales was R194.0m, and 58% of trading days (607 of 1,053) lost money.
@@ -56,7 +56,7 @@ Retail_Sales_Analysis/
 ├── 1.Project Description & Raw Data/   # Case study brief and raw dataset
 ├── 2.Project Planning/                 # Miro process plan, Canva Gantt chart
 ├── 3.Data Processing/                  # Databricks SQL code + Excel output
-└── 4.Project Presentation/             # Final presentation + Power BI, Excel and Looker Studio dashboards
+└── 4.Project Presentation/             # Final presentation + Power BI, Excel, Looker Studio and Lovable dashboards
 ```
 
 ## Author
